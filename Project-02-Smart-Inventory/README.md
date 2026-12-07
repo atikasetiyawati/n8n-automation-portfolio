@@ -69,6 +69,7 @@ Completed — Core workflow successfully tested.
 10. Screenshots
 
 <img width="778" height="272" alt="Screenshot 2026-12-07 114514" src="https://github.com/user-attachments/assets/437e0a3f-85fe-4632-9625-c0ddc966b0f6" />
+
 <img width="194" height="342" alt="Screenshot 2026-12-07 114202" src="https://github.com/user-attachments/assets/86298aa5-c2d0-4520-83ce-d1fea6a5554d" />
 
 
