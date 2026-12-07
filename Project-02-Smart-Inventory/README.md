@@ -32,16 +32,18 @@ Project 02 — Smart Inventory: Automatic Low Stock Alert
    - f FALSE, no email is sent.
 
 6. Testing Data
+
+   
    <img width="320" height="219" alt="Screenshot 2026-12-07 114252" src="https://github.com/user-attachments/assets/43eeb933-537f-4104-b004-b045a35839e0" />
 
-7. Testing Results
+8. Testing Results
    The workflow was successfully tested using four simulated product records.
     - 4 product records were processed.
     - 2 products triggered email notifications.
     - 2 products did not trigger notifications.
     - Both low-stock notification emails were successfully received.
 
-8. Key Concepts Learned
+9. Key Concepts Learned
     - Manual Trigger
     - Google Sheets integration
     - IF Node and conditional logic
@@ -49,15 +51,19 @@ Project 02 — Smart Inventory: Automatic Low Stock Alert
     - Gmail integration
     - Workflow testing
 
-9. Project Status
+10. Project Status
     Completed — Core workflow successfully tested.
 
-10. Screenshots
+11. Screenshots
 
       Workflow Overview
+
+    
        <img width="778" height="272" alt="Screenshot 2026-12-07 114514" src="https://github.com/user-attachments/assets/437e0a3f-85fe-4632-9625-c0ddc966b0f6" />
 
       Email Confirmation
+
+    
        <img width="194" height="342" alt="Screenshot 2026-12-07 114202" src="https://github.com/user-attachments/assets/86298aa5-c2d0-4520-83ce-d1fea6a5554d" />
 
 *This project was created as part of my n8n automation learning portfolio.*
