@@ -25,11 +25,11 @@ Project 02 — Smart Inventory: Automatic Low Stock Alert
    Manual Trigger → Google Sheets → IF Node → Gmail
 
    Workflow Logic
-    1. Manual Trigger starts the workflow.
-    2. Google Sheets retrieves product inventory data.
-    3. IF Node checks whether Stock is less than or equal to Minimum Stock.
-    4. If TRUE, Gmail sends a low-stock notification.
-    5. If FALSE, no email is sent.
+   - Manual Trigger starts the workflow.
+   - Google Sheets retrieves product inventory data.
+   - IF Node checks whether Stock is less than or equal to Minimum Stock.
+   - If TRUE, Gmail sends a low-stock notification.
+   - f FALSE, no email is sent.
 
 6. Testing Data
    <img width="320" height="219" alt="Screenshot 2026-12-07 114252" src="https://github.com/user-attachments/assets/43eeb933-537f-4104-b004-b045a35839e0" />
@@ -54,10 +54,10 @@ Project 02 — Smart Inventory: Automatic Low Stock Alert
 
 10. Screenshots
 
-    1. Workflow Overview
+      Workflow Overview
        <img width="778" height="272" alt="Screenshot 2026-12-07 114514" src="https://github.com/user-attachments/assets/437e0a3f-85fe-4632-9625-c0ddc966b0f6" />
 
-    2. Email Confirmation
+      Email Confirmation
        <img width="194" height="342" alt="Screenshot 2026-12-07 114202" src="https://github.com/user-attachments/assets/86298aa5-c2d0-4520-83ce-d1fea6a5554d" />
 
 *This project was created as part of my n8n automation learning portfolio.*
